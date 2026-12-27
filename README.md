@@ -1,5 +1,7 @@
 # CustomKeyEcho
 
+[在 mzsh.me 查看我的更多插件与工具](https://mzsh.me/g/works/)
+
 自定义按键回声 — 为了打游戏方便写的自定义按键回声，用来代替鼠标宏。
 
 ## 核心功能
